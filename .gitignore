@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+out/
+.DS_Store
+.pytest_cache/
+# third-party pictures (seller listings, stock photo): not ours to publish
+docs/img/
+docs/AR_Glass_Prototype_Plan.pdf
+tests/data/hands.jpg

@@ -45,6 +45,8 @@ uv run python -m tools.p4_stereo PORT_A:180 PORT_B:180 --baseline 0.065   # http
 
 ![Layout study of the minimum build](docs/photos/layout.jpg)
 
+![The glasses in hand, with the two camera views and depth on the laptop](docs/photos/bench.jpg)
+
 ## Demo day
 
 ![Presenting at PowerHouse](docs/photos/demo.jpg)

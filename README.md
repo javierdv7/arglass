@@ -2,12 +2,11 @@
 
 Tethered AR glasses: sensors and displays on the head, all computing on a Mac (later a Snapdragon). Built in Shenzhen and shown, exposed PCBs and all, at the PowerHouse Christmas demo day 2026.
 
-![The prototype: two camera boards on a glasses frame](docs/photos/glasses.jpg)
+![The prototype: two camera boards on a glasses frame](docs/media/glasses.jpg)
 
-<p>
-  <img src="docs/photos/portrait.jpg" width="49%" alt="Wearing the prototype at PowerHouse">
-  <img src="docs/photos/post.jpg" width="35%" alt="PowerHouse post about the demo">
-</p>
+![Wearing the prototype at PowerHouse](docs/media/portrait.jpg)
+
+<img src="docs/media/post.jpg" width="60%" alt="PowerHouse post about the demo">
 
 ## What it does today
 
@@ -15,7 +14,7 @@ Tethered AR glasses: sensors and displays on the head, all computing on a Mac (l
 - The Mac finds hands and people in each eye's picture and works out depth between the two (`tools/p4_stereo.py`).
 - A MuJoCo simulator of the full glasses, with displays, measures what the wearer would see before the optics are bought.
 
-![Simulator: both eyes through the display, stereo pair, depth and detections](docs/photos/sim.jpg)
+![Simulator: both eyes through the display, stereo pair, depth and detections](docs/media/sim.jpg)
 
 Purpose: guide a person through a job, with instructions attached to the real objects and the system knowing where the hands are.
 
@@ -43,11 +42,11 @@ uv run python -m tools.p4_stereo PORT_A:180 PORT_B:180 --baseline 0.065   # http
 - `tools/`: live camera stream and stereo depth
 - `models/`: MediaPipe hand and object models (Apache-2.0)
 
-![Layout study of the minimum build](docs/photos/layout.jpg)
+![Layout study of the minimum build](docs/media/layout.jpg)
 
-![The glasses in hand, with the two camera views and depth on the laptop](docs/photos/bench.jpg)
+![The glasses in hand, with the two camera views and depth on the laptop](docs/media/bench.jpg)
 
 ## Demo day
 
-![Presenting at PowerHouse](docs/photos/demo.jpg)
-![The room](docs/photos/room.jpg)
+![Presenting at PowerHouse](docs/media/demo.jpg)
+![The room](docs/media/room.jpg)
